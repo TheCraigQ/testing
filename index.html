@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Наш первый месяц</title>
+<title>Наш месяц</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Marck+Script&display=swap" rel="stylesheet">
 <style>
 :root{--night:#2a1230;--plum:#4a1f4f;--peony:#ff8fb1;--butter:#ffd98e;--milk:#fff3ee}
@@ -76,7 +76,7 @@ figcaption{font:1.5rem "Marck Script",cursive;margin-top:.7rem}
 <div id="bg"></div>
 
 <div id="lock">
-  <h2>Введи наш пароль</h2>
+  <h2>Введи пароль!</h2>
   <input id="pass" inputmode="numeric" maxlength="10" aria-label="Пароль" autocomplete="off">
   <button type="button" id="go">Открыть</button>
   <p id="msg" role="status"></p>
@@ -88,8 +88,8 @@ figcaption{font:1.5rem "Marck Script",cursive;margin-top:.7rem}
   <div class="side right" aria-hidden="true"><span>L$D<i class="vinyl"></i>A$AP Rocky<i class="vinyl"></i>L$D<i class="vinyl"></i>A$AP Rocky<i class="vinyl"></i>L$D<i class="vinyl"></i>A$AP Rocky<i class="vinyl"></i>L$D<i class="vinyl"></i>A$AP Rocky<i class="vinyl"></i>L$D<i class="vinyl"></i>A$AP Rocky<i class="vinyl"></i>L$D<i class="vinyl"></i>A$AP Rocky<i class="vinyl"></i>L$D<i class="vinyl"></i>A$AP Rocky<i class="vinyl"></i>L$D<i class="vinyl"></i>A$AP Rocky<i class="vinyl"></i>L$D<i class="vinyl"></i>A$AP Rocky<i class="vinyl"></i>L$D<i class="vinyl"></i>A$AP Rocky<i class="vinyl"></i></span></div>
   <header>
     <section>
-      <h1>Наш первый месяц</h1>
-      <p>12 ноября — 12 декабря 2026</p>
+      <h1>Наш первый месяц вместе</h1>
+      <p>06 сентебря — 12 декабря 2026</p>
       <p>Листай вниз, моя любимая ↓</p>
     </section>
   </header>
@@ -114,11 +114,11 @@ figcaption{font:1.5rem "Marck Script",cursive;margin-top:.7rem}
 <script>
 // ВОСПОМИНАНИЯ: [подпись, комментарий]. Первая строка относится к photos/1.jpg и так далее.
 const memories = [
-  ["День, когда всё началось", "Я волновался больше, чем показывал."],
-  ["Наша первая прогулка", "Не хотелось идти домой."],
+  ["Наши первые милые фото)", "Я волновался больше, чем показывал."],
+  ["Лучший день рождения", "Никогда не забуду его."],
   ["Ты смеёшься", "Мой любимый звук."],
-  ["Вкусный вечер", "Еда была хорошая, компания лучше."],
-  ["Просто мы", "Ничего особенного, и это прекрасно."],
+  ["Первый приезд к тебе", "Погода была хорошая, компания лучше."],
+  ["Просто мы", "В моих обятьях, и это прекрасно."],
   ["Мой любимый момент", "Хочу повторить."]
 ];
 
@@ -230,7 +230,7 @@ function openSite(){
 let opened = false;
 function check(){
   if (opened) return;
-  if ($("pass").value.replace(/\D/g, "") === "12112026"){
+  if ($("pass").value.replace(/\D/g, "") === "12112026aa"){
     opened = true;
     $("pass").blur();
     openSite();
